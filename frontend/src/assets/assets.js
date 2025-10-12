@@ -11,7 +11,7 @@ import woman_tshirt_sample1 from './woman_tshirt_sample1.png';
 import woman_tshirt_sample2 from './woman_tshirt_sample2.png';
 import woman_tshirt_sample3 from './woman_tshirt_sample3.png';
 import logo from './logo.png';
-import search from './search.png';
+import search from './Search.png';
 import profile from './profile.png';
 import cart from './cart.png';
 import menu from './Menu.png';

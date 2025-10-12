@@ -1,13 +1,13 @@
 
-import {createContext ,useState,useEffect} from "react";
+import {createContext,useState,useEffect} from "react";
 import { useNavigate } from "react-router-dom";
 //import {products} from "../assets/assets";
 import {toast} from "react-toastify";
 import axios from 'axios'
 
+export const ShopContext = createContext();;
 
-export const ShopContext = createContext();
-
+ 
 const ShopContextProvider = (props) => {
     const currency = '$';
     const delivery_fee = 10;
