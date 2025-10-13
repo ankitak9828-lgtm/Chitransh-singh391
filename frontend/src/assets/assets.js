@@ -12,7 +12,7 @@ import woman_tshirt_sample2 from './woman_tshirt_sample2.png';
 import woman_tshirt_sample3 from './woman_tshirt_sample3.png';
 import logo from './logo.png';
 import search from './Search.png';
-import profile from './profile.png';
+import profile from './Profile.png';
 import cart from './cart.png';
 import menu from './Menu.png';
 import left_side_arrow from './left_side_arrow.png';
