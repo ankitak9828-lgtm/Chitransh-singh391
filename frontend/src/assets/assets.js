@@ -27,9 +27,9 @@ import star_icon from './star_icon.png';
 import dull_star from './dull_star.png';
 import bin_icon from './bin_icon.png';
 import Stripe_icon from './Stripe_icon.png';
-import Razorpay_icon from './razorpay_icon.png';
+import razorpay_icon from './razorpay_icon.png';
 import about_img from './about_img.png';
-import Contect_us from './Contact_us.png';
+import Contact_us from './Contact_us.png';
 
 export const assets = {
     logo,
