@@ -17,7 +17,7 @@ import cart from './cart.png';
 import menu from './Menu.png';
 import left_side_arrow from './left_side_arrow.png';
 import Hero from './Hero.png';
-import Child_girl from './Child_girl.png';
+import Child_girl from './child_girl.png';
 import exchange_icon from './exchange_icon.png';
 import quality from './Quality.png';
 import handshake from './handshake_icon.png';
@@ -49,8 +49,8 @@ export const assets = {
     bin_icon,
     Stripe_icon,
     about_img,
-    Contect_us,
-    Razorpay_icon,
+    Contact_us,
+    razorpay_icon,
     left_side_arrow,
     kids_wear_sample1,
     kids_wear_sample2,
